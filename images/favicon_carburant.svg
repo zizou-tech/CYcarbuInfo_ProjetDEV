@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+<circle cx="32" cy="32" r="31" fill="#34c18a"/>
+<path fill="#c9c3be" d="M20 13h24a2 2 0 0 1 2 2v35h1.5a2.5 2.5 0 1 1 0 5h-31a2.5 2.5 0 1 1 0-5H18V15a2 2 0 0 1 2-2z"/>
+<rect x="22" y="16.2" width="18" height="11.6" rx="1.4" fill="#f2f2f2"/>
+<rect x="27" y="19.1" width="10" height="1.4" rx=".7" fill="#5b5654"/>
+<rect x="27" y="22.1" width="10" height="1.4" rx=".7" fill="#5b5654"/>
+<rect x="22" y="31.3" width="5" height="11.2" rx="1.1" fill="#9a928d"/>
+<rect x="29.5" y="31.3" width="5" height="11.2" rx="1.1" fill="#9a928d"/>
+<rect x="37" y="31.3" width="5" height="11.2" rx="1.1" fill="#9a928d"/>
+<rect x="23.5" y="33" width="2.2" height="7.8" rx=".7" fill="#6d6764"/>
+<rect x="31" y="33" width="2.2" height="7.8" rx=".7" fill="#6d6764"/>
+<rect x="38.5" y="33" width="2.2" height="7.8" rx=".7" fill="#6d6764"/>
+<path fill="#4a4643" d="M47 23h2a2 2 0 0 1 2 2v20.5a1.5 1.5 0 0 1-1.5 1.5H46a1 1 0 0 1-1-1V24a1 1 0 0 1 1-1zm2 2h-2v20h2z"/>
+<path fill="#4a4643" d="M47.8 12.7a1 1 0 0 1 1.4 0l3.8 3.8a1 1 0 0 1 0 1.4l-1.4 1.4-5.2-5.2z"/>
+<path fill="#ff5252" d="M51.6 16.5 54 18.9l-1.7 1.7a1.5 1.5 0 0 1-2.1 0l-2-2z"/>
+</svg>

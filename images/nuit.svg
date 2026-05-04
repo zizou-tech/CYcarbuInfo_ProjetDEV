@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" width="600" height="760" role="img" aria-label="Nuit">
+  <rect x="40" y="40" width="520" height="520" rx="70" fill="#0B2C97"/>
+
+  <circle cx="295" cy="300" r="175" fill="#FFFFFF"/>
+  <circle cx="375" cy="240" r="160" fill="#0B2C97"/>
+
+  <path fill="#FFFFFF" d="M425 165
+    C432 191 438 198 464 205
+    C470 207 470 215 464 217
+    C438 224 432 231 425 257
+    C423 263 415 263 413 257
+    C406 231 400 224 374 217
+    C368 215 368 207 374 205
+    C400 198 406 191 413 165
+    C415 159 423 159 425 165Z"/>
+
+  <text x="300" y="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="700" fill="#313C4D">Nuit</text>
+</svg>

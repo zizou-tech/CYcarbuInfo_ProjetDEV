@@ -1,0 +1,1447 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html,
+body{
+    min-height:100%;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f6f9;
+    color:#1f2937;
+    display:flex;
+    flex-direction:column;
+}
+header{
+    background:linear-gradient(135deg,#cad2e1,#dbeafe,#dad6ea);
+    color:#1e3a8a;
+    padding:12px 24px 18px;
+    border-bottom:1px solid #cbd5e1;
+}
+.ligne-header{
+    width:100%;
+    display:grid;
+    grid-template-columns:100px 120px 1fr 120px;
+    align-items:center;
+    gap:12px;
+}
+.titre-cache{
+    position:absolute;
+    width:1px;
+    height:1px;
+    padding:0;
+    margin:-1px;
+    overflow:hidden;
+    clip-path:inset(50%);
+    white-space:nowrap;
+    border:0;
+}
+.bloc-logo{
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+    text-decoration:none;
+}
+.bloc-logo img{
+    width:76px;
+    height:auto;
+    display:block;
+    background:transparent;
+}
+.choix-langue{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-width:112px;
+}
+.centre-header{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    text-align:center;
+}
+.centre-header h1,
+.titre-marque{
+    font-size:30px;
+    color:#1e3a8a;
+    text-align:center;
+    line-height:1.1;
+    margin:0;
+    font-weight:800;
+}
+h1{
+    color:#1e3a8a;
+    text-align: center;
+}
+h2{
+    color:#1e40af;
+    text-align: center;
+}
+.outils-header{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:flex-end;
+    gap:10px;
+}
+.choix-langue ul,
+.menu_de_navigation ul,
+.choix-style ul{
+    list-style:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    margin:0;
+    padding:0;
+}
+.choix-langue ul,
+.choix-style ul{
+    flex-wrap:nowrap;
+    gap:8px;
+}
+.menu_de_navigation a{
+    display:inline-block;
+    text-decoration:none;
+    color:#312e81;
+    font-weight:bold;
+    font-size:14px;
+    padding:8px 14px;
+    border-radius:8px;
+    background:#f8fafc;
+    border:1px solid #cbd5e1;
+    transition:background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+.menu_de_navigation a:hover{
+    background:#4f8cff;
+    color:#ffffff;
+    transform:translateY(-1px);
+}
+.bouton-icone-header,
+.choix-langue .bouton-icone-header,
+.choix-style .bouton-icone-header{
+    width:48px;
+    height:40px;
+    padding:5px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:14px;
+    background:#f8fafc;
+    border:1px solid #cbd5e1;
+    box-shadow:0 4px 10px rgba(15,23,42,0.08);
+    text-decoration:none;
+    transition:transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+.bouton-icone-header:hover,
+.choix-langue .bouton-icone-header:hover,
+.choix-style .bouton-icone-header:hover{
+    background:#eef4ff;
+    border-color:#3b82f6;
+    transform:translateY(-2px);
+    box-shadow:0 8px 18px rgba(37,99,235,0.18);
+}
+.bouton-icone-header.actif,
+.choix-langue .bouton-icone-header.actif,
+.choix-style .bouton-icone-header.actif{
+    background:#dbeafe;
+    border:2px solid #2563eb;
+    box-shadow:0 0 0 3px rgba(37,99,235,0.14);
+}
+.bouton-icone-header img{
+    display:block;
+    max-width:100%;
+    max-height:100%;
+    object-fit:contain;
+}
+.choix-langue .bouton-icone-header img{
+    width:36px;
+    height:25px;
+}
+.choix-style .bouton-icone-header img{
+    width:31px;
+    height:31px;
+}
+@media (max-width:1050px){
+    .ligne-header{
+        grid-template-columns:90px 112px 1fr 112px;
+        gap:10px;
+    }
+    .centre-header h1,
+    .titre-marque{
+        font-size:26px;
+    }
+    .menu_de_navigation a{
+        padding:7px 10px;
+        font-size:13px;
+    }
+    .bloc-logo img{
+        width:72px;
+    }
+}
+@media (max-width:800px){
+    .ligne-header{
+        grid-template-columns:1fr;
+        justify-items:center;
+        gap:14px;
+    }
+    .bloc-logo,
+    .choix-langue,
+    .centre-header,
+    .outils-header{
+        width:100%;
+        justify-content:center;
+    }
+    .bloc-logo{
+        justify-content:center;
+    }
+    .outils-header{
+        flex-direction:row;
+    }
+    .menu_de_navigation ul{
+        flex-wrap:wrap;
+    }
+}
+main,
+.page-principale,
+.page-technique,
+.page-accueil{
+    flex:1;
+    width:min(1040px, 92%);
+    margin:0 auto;
+    padding:22px 0;
+}
+main section,
+.cadre-doux,
+.coin-carte-france,
+.cadre-technique,
+.ouverture-technique,
+.section-introduction-accueil,
+.section-carte-france,
+.section-recherche-localisation,
+.bloc-message-erreur,
+.bloc-region-selectionnee{
+    background:#ffffff;
+    padding:18px;
+    margin-bottom:18px;
+    border-radius:14px;
+    box-shadow:0 4px 14px rgba(0,0,0,0.08);
+}
+main section h2,
+.cadre-doux h2,
+.cadre-technique h2,
+.ouverture-technique h2,
+.section-introduction-accueil h2,
+.section-recherche-localisation h2{
+    color:#1e40af;
+    margin-bottom:12px;
+}
+main p,
+.cadre-doux p,
+.cadre-technique p,
+.ouverture-technique p,
+.bas-page p,
+.section-introduction-accueil p,
+.section-recherche-localisation p,
+.bloc-region-selectionnee p{
+    line-height:1.6;
+    margin-bottom:12px;
+}
+main ul,
+main ol,
+.cadre-doux ul,
+.cadre-doux ol{
+    margin-left:20px;
+    margin-bottom:12px;
+}
+main li,
+.cadre-doux li{
+    margin-bottom:6px;
+}
+.section-introduction-accueil{
+    padding:20px;
+}
+.entete-accueil{
+    text-align:center;
+    margin-bottom:18px;
+}
+.entete-accueil h1{
+    font-size:34px;
+    color:#1e3a8a;
+    margin-bottom:10px;
+    line-height:1.2;
+}
+.texte-introduction-court{
+    display:inline-block;
+    margin-bottom:6px;
+    color:#4b5563;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:0.3px;
+}
+.texte-presentation-site{
+    max-width:760px;
+    margin:0 auto;
+    color:#374151;
+    line-height:1.6;
+}
+.zone-recherches-rapides{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+}
+.section-carte-france{
+    text-align:center;
+    padding:14px;
+}
+.bloc-carte-france{
+    display:inline-block;
+    width:100%;
+    padding:10px;
+    background:#ffffff;
+}
+.image-carte-france,
+.visuel-carte-france{
+    display:block;
+    max-width:100%;
+    height:auto;
+    margin:0 auto;
+    border-radius:12px;
+}
+.section-recherche-localisation{
+    padding:20px;
+}
+.entete-recherche-localisation{
+    text-align:center;
+    margin-bottom:18px;
+}
+.entete-recherche-localisation h2{
+    margin-bottom:8px;
+}
+.bloc-region-selectionnee{
+    border-left:6px solid #4f8cff;
+}
+.bloc-message-erreur,
+.message-probleme{
+    border-left:6px solid #dc2626;
+    background:#fff7f7;
+}
+.formulaire-lisible,
+.formulaire-principal{
+    display:grid;
+    gap:10px;
+}
+.formulaire-lisible label,
+.formulaire-principal label{
+    font-weight:600;
+    color:#1f2937;
+    font-size:14px;
+}
+.formulaire-lisible input[type="text"],
+.formulaire-lisible select,
+.formulaire-lisible button,
+.formulaire-principal input[type="text"],
+.formulaire-principal select,
+.formulaire-principal button{
+    width:100%;
+    padding:11px 13px;
+    border:1px solid #cbd5e1;
+    border-radius:10px;
+    font-size:15px;
+    background:#ffffff;
+}
+.formulaire-lisible input[type="text"]:focus,
+.formulaire-lisible select:focus,
+.formulaire-principal input[type="text"]:focus,
+.formulaire-principal select:focus{
+    outline:none;
+    border-color:#4f8cff;
+    box-shadow:0 0 0 3px rgba(79,140,255,0.18);
+}
+.formulaire-lisible button,
+.formulaire-principal button{
+    border:none;
+    background:#4f8cff;
+    color:#ffffff;
+    font-weight:bold;
+    cursor:pointer;
+    transition:background 0.2s ease, transform 0.2s ease;
+}
+.formulaire-lisible button:hover,
+.formulaire-principal button:hover{
+    background:#1e40af;
+    transform:translateY(-1px);
+}
+.bouton-secondaire,
+.bouton-action-secondaire{
+    background:#eaf1ff !important;
+    color:#1e3a8a !important;
+    border:1px solid #bfd0ff !important;
+}
+.texte-aide-formulaire,
+.phrase-coup-main{
+    color:#4b5563;
+    font-size:14px;
+    line-height:1.5;
+}
+.bloc-recherche-rapide,
+.bloc-recherche-autour{
+    background:#ffffff;
+    border:1px solid #dbe2e8;
+    border-radius:14px;
+    padding:16px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.06);
+}
+.texte-milieu{
+    text-align:center;
+}
+.espace-bas{
+    margin-bottom:20px;
+}
+.espace-haut-simple{
+    margin-top:12px;
+}
+.affichage-souple{
+    display:inline-block;
+}
+.rangee-cartes,
+.rangee-statistiques{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:16px;
+}
+.mini-bloc-info,
+.memo-recherche,
+.carte-chiffre,
+.station-a-la-une,
+.fiche-station{
+    background:#ffffff;
+    border:1px solid #dbe2e8;
+    border-radius:14px;
+    padding:16px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.06);
+}
+.resume-resultats,
+.cadre-qui-ressort{
+    background:#ffffff;
+    border-left:6px solid #4f8cff;
+}
+.bloc-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.bloc-logo img {
+    width: 60px;
+    height: 60px;
+    display: block;
+    object-fit: contain;
+}
+.titre-cache {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+.fiche-station h2,
+.fiche-station h3,
+.station-a-la-une h2,
+.station-a-la-une h3,
+.carte-chiffre h2{
+    color:#1e3a8a;
+    margin-bottom:10px;
+}
+.zone-station,
+.zone-prix,
+.coin-carburants,
+.coin-services,
+.image-film-ghibli,
+.liste-legende,
+.zone-graphique-toile{
+    margin-top:12px;
+}
+.zone-prix ul,
+.coin-carburants ul,
+.coin-services ul,
+.zone-station ul{
+    margin-left:20px;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:14px;
+    background:#ffffff;
+    overflow:hidden;
+    border-radius:10px;
+}
+table caption{
+    font-weight:bold;
+    margin-bottom:10px;
+}
+table th,
+table td{
+    border:1px solid #d1d5db;
+    padding:10px;
+    text-align:center;
+}
+table th{
+    background:#4f8cff;
+    color:#ffffff;
+}
+table tr:nth-child(even){
+    background:#f1f5f9;
+}
+.zone-graphique-toile{
+    background:#ffffff;
+    border:1px solid #dbe2ec;
+    border-radius:10px;
+    padding:12px;
+    overflow-x:auto;
+    position:relative;
+}
+.zone-graphique-toile canvas{
+    display:block;
+    width:100%;
+    max-width:100%;
+    height:auto;
+}
+.image-film-ghibli img{
+    max-width:100%;
+    height:auto;
+    border-radius:10px;
+    display:block;
+}
+.bg-white{
+    background:#ffffff;
+}
+.border{
+    border:1px solid #dbe2ec;
+}
+.rounded{
+    border-radius:10px;
+}
+.shadow{
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+.p-3{
+    padding:12px;
+}
+.page-resultats-carbuscope{
+    width:min(1180px,94%);
+}
+.resume-chiffres-carbuscope{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:14px;
+    margin-bottom:20px;
+}
+.fiche-horizontale-station-carbuscope{
+    background:#ffffff;
+    border:1px solid #dbe2e8;
+    border-radius:18px;
+    padding:22px;
+    box-shadow:0 4px 16px rgba(0,0,0,0.08);
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:22px;
+    margin-bottom:18px;
+}
+.colonne-identite-station-carbuscope{
+    grid-column:1 / -1;
+    border-bottom:1px solid #e5e7eb;
+    padding-bottom:14px;
+}
+.entete-station-carbuscope{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:14px;
+    margin-bottom:12px;
+}
+.entete-station-carbuscope h3{
+    color:#1e3a8a;
+    font-size:22px;
+}
+.badge-etat-station-carbuscope{
+    display:inline-block;
+    padding:7px 13px;
+    border-radius:999px;
+    font-size:13px;
+    font-weight:bold;
+    white-space:nowrap;
+}
+.colonne-identite-station-carbuscope p{
+    display:inline-block;
+    margin-right:22px;
+    margin-bottom:8px;
+}
+.colonne-horaires-station-carbuscope,
+.colonne-prix-station-carbuscope,
+.colonne-services-station-carbuscope{
+    background:transparent;
+    border:none;
+    padding:0;
+}
+.colonne-horaires-station-carbuscope,
+.colonne-prix-station-carbuscope{
+    border-right:1px solid #e5e7eb;
+    padding-right:18px;
+}
+.colonne-services-station-carbuscope{
+    grid-column:1 / -1;
+    border-top:1px solid #e5e7eb;
+    padding-top:14px;
+}
+.colonne-horaires-station-carbuscope h4,
+.colonne-prix-station-carbuscope h4,
+.colonne-services-station-carbuscope h4{
+    color:#1e40af;
+    font-size:18px;
+    margin-bottom:10px;
+}
+.colonne-services-station-carbuscope ul{
+    columns:2;
+    column-gap:34px;
+}
+.etat-station-ouverte{
+    background:#dcfce7;
+    color:#166534;
+    border:1px solid #86efac;
+}
+.etat-station-fermee{
+    background:#fee2e2;
+    color:#991b1b;
+    border:1px solid #fecaca;
+}
+.etat-station-inconnue{
+    background:#fef3c7;
+    color:#92400e;
+    border:1px solid #fde68a;
+}
+.page-statistiques{
+    flex:1;
+    width:min(1040px, 92%);
+    margin:0 auto;
+    padding:22px 0;
+}
+.introduction-statistiques,
+.bloc-villes-populaires{
+    background:#ffffff;
+    padding:20px;
+    margin-bottom:18px;
+    border-radius:14px;
+    box-shadow:0 4px 14px rgba(0,0,0,0.08);
+}
+.introduction-statistiques h1{
+    color:#1e3a8a;
+    margin-bottom:10px;
+}
+.introduction-statistiques p,
+.entete-villes-populaires p{
+    line-height:1.6;
+    color:#374151;
+}
+.resume-chiffres-site{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:16px;
+    margin-bottom:18px;
+}
+.carte-resume-statistique{
+    background:#ffffff;
+    border:1px solid #dbe2e8;
+    border-radius:14px;
+    padding:18px;
+    text-align:center;
+    box-shadow:0 3px 10px rgba(0,0,0,0.06);
+}
+.carte-resume-statistique h2{
+    color:#1e3a8a;
+    font-size:34px;
+    margin-bottom:8px;
+}
+.carte-resume-statistique p{
+    color:#4b5563;
+    font-weight:bold;
+}
+.entete-villes-populaires{
+    text-align:center;
+    margin-bottom:18px;
+}
+.entete-villes-populaires h2{
+    color:#1e40af;
+    margin-bottom:8px;
+}
+.message-statistiques-vide{
+    text-align:center;
+    color:#4b5563;
+}
+.zone-graphique-statistiques{
+    width:100%;
+    margin-top:30px;
+    padding:24px;
+    background:#ffffff;
+    border:1px solid #dbe2ec;
+    border-radius:24px;
+    box-shadow:0 18px 45px rgba(15, 23, 42, 0.08);
+    overflow-x:auto;
+}
+.zone-graphique-statistiques canvas{
+    display:block;
+    max-width:100%;
+    height:auto;
+    margin:0 auto;
+    background:#ffffff;
+    border-radius:18px;
+}
+.liste-villes-consultees{
+    margin-top:16px;
+    display:grid;
+    gap:10px;
+}
+.ligne-ville-consultee{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    background:#f8fafc;
+    border:1px solid #e5e7eb;
+    border-radius:10px;
+    padding:10px 12px;
+}
+.ligne-ville-consultee strong{
+    color:#1e3a8a;
+}
+.ligne-ville-consultee span{
+    color:#374151;
+    font-weight:600;
+}
+.site-footer,
+.bas-page{
+    background:linear-gradient(135deg,#cad2e1,#dbeafe,#dad6ea);
+    color:#111827;
+    padding:26px 70px;
+    border-top:1px solid #cbd5e1;
+    margin-top:auto;
+}
+.site-footer .footer-contenu,
+.footer-contenu{
+    width:100%;
+    max-width:none;
+    margin:0;
+    display:grid;
+    grid-template-columns:1fr auto 1fr;
+    align-items:center;
+    gap:24px;
+}
+.site-footer .footer-gauche,
+.footer-gauche{
+    justify-self:start;
+    text-align:left;
+    margin:0;
+    line-height:1.6;
+}
+.site-footer .footer-centre,
+.footer-centre{
+    justify-self:center;
+    text-align:center;
+    margin:0;
+    line-height:1.6;
+    white-space:nowrap;
+}
+.site-footer .footer-centre p,
+.footer-centre p{
+    margin:0;
+}
+.site-footer .footer-droite,
+.footer-droite{
+    justify-self:end;
+    text-align:right;
+    margin:0;
+    line-height:1.6;
+}
+.site-footer .footer-centre a,
+.footer-centre a{
+    color:#1e3a8a;
+    font-weight:bold;
+    text-decoration:none;
+}
+.site-footer .footer-centre a:hover,
+.footer-centre a:hover{
+    text-decoration:underline;
+}
+body.mode-nuit{
+    background:#07111f;
+    color:#f3f4f6;
+}
+body.mode-nuit header,
+body.mode-nuit .site-footer,
+body.mode-nuit .bas-page{
+    background:linear-gradient(135deg,#07111f,#10233f,#1d2f5c);
+    color:#f8fafc;
+    border-color:#4b6b9b;
+}
+body.mode-nuit main section,
+body.mode-nuit .cadre-doux,
+body.mode-nuit .coin-carte-france,
+body.mode-nuit .cadre-technique,
+body.mode-nuit .ouverture-technique,
+body.mode-nuit .section-introduction-accueil,
+body.mode-nuit .section-carte-france,
+body.mode-nuit .section-recherche-localisation,
+body.mode-nuit .bloc-region-selectionnee,
+body.mode-nuit .carte-resume-statistique,
+body.mode-nuit .zone-graphique-statistiques,
+body.mode-nuit .fiche-horizontale-station-carbuscope,
+body.mode-nuit .carte-chiffre,
+body.mode-nuit .mini-bloc-info,
+body.mode-nuit .memo-recherche,
+body.mode-nuit .station-a-la-une,
+body.mode-nuit .fiche-station,
+body.mode-nuit .bloc-recherche-rapide,
+body.mode-nuit .bloc-recherche-autour,
+body.mode-nuit .introduction-statistiques,
+body.mode-nuit .bloc-villes-populaires{
+    background:#132238;
+    color:#f3f4f6;
+    border-color:#355276;
+    box-shadow:0 12px 32px rgba(0,0,0,0.42);
+}
+body.mode-nuit .bloc-message-erreur,
+body.mode-nuit .message-probleme{
+    background:#3a1720;
+    color:#fee2e2;
+    border-color:#fb7185;
+}
+body.mode-nuit .centre-header h1,
+body.mode-nuit .titre-marque,
+body.mode-nuit main h1,
+body.mode-nuit main section h2,
+body.mode-nuit .cadre-doux h2,
+body.mode-nuit .cadre-technique h2,
+body.mode-nuit .ouverture-technique h2,
+body.mode-nuit .section-introduction-accueil h2,
+body.mode-nuit .section-recherche-localisation h2,
+body.mode-nuit .entete-accueil h1,
+body.mode-nuit .entete-villes-populaires h2,
+body.mode-nuit .ligne-ville-consultee strong,
+body.mode-nuit .carte-resume-statistique h2,
+body.mode-nuit label,
+body.mode-nuit strong,
+body.mode-nuit .fiche-station h2,
+body.mode-nuit .fiche-station h3,
+body.mode-nuit .station-a-la-une h2,
+body.mode-nuit .station-a-la-une h3,
+body.mode-nuit .carte-chiffre h2{
+    color:#bfdbfe;
+}
+body.mode-nuit p,
+body.mode-nuit li,
+body.mode-nuit span,
+body.mode-nuit .texte-presentation-site,
+body.mode-nuit .texte-introduction-court,
+body.mode-nuit .carte-resume-statistique p,
+body.mode-nuit .message-statistiques-vide,
+body.mode-nuit .ligne-ville-consultee span,
+body.mode-nuit .footer-gauche,
+body.mode-nuit .footer-centre,
+body.mode-nuit .footer-droite{
+    color:#e5e7eb;
+}
+body.mode-nuit .menu_de_navigation a,
+body.mode-nuit .choix-langue a,
+body.mode-nuit .choix-style a,
+body.mode-nuit .bouton-icone-header{
+    background:#eef4ff;
+    color:#0f172a;
+    border-color:#93c5fd;
+    box-shadow:0 5px 16px rgba(0,0,0,0.25);
+}
+body.mode-nuit .menu_de_navigation a:hover,
+body.mode-nuit .choix-langue a:hover,
+body.mode-nuit .choix-style a:hover,
+body.mode-nuit .bouton-icone-header:hover{
+    background:#60a5fa;
+    color:#08111f;
+    border-color:#dbeafe;
+}
+body.mode-nuit .bouton-icone-header.actif,
+body.mode-nuit .choix-langue .bouton-icone-header.actif,
+body.mode-nuit .choix-style .bouton-icone-header.actif{
+    background:#bfdbfe;
+    border-color:#ffffff;
+    box-shadow:0 0 0 3px rgba(255,255,255,0.28), 0 8px 18px rgba(0,0,0,0.32);
+}
+body.mode-nuit input,
+body.mode-nuit select,
+body.mode-nuit textarea{
+    background:#f8fafc;
+    color:#0f172a;
+    border:1px solid #93c5fd;
+}
+body.mode-nuit input::placeholder,
+body.mode-nuit textarea::placeholder{
+    color:#475569;
+}
+body.mode-nuit table,
+body.mode-nuit th,
+body.mode-nuit td{
+    border-color:#5b769e;
+}
+body.mode-nuit th{
+    background:#2563eb;
+    color:#ffffff;
+}
+body.mode-nuit tr,
+body.mode-nuit .ligne-ville-consultee{
+    background:#172842;
+    color:#f3f4f6;
+    border-color:#355276;
+}
+body.mode-nuit a{
+    color:#bfdbfe;
+}
+body.mode-nuit .zone-graphique-statistiques canvas,
+body.mode-nuit .zone-graphique-toile canvas,
+body.mode-nuit .bloc-carte-france{
+    background:#ffffff;
+}
+@media (max-width:1050px){
+    .ligne-header{
+        grid-template-columns:90px auto 1fr auto;
+        gap:12px;
+    }
+    .centre-header h1,
+    .titre-marque{
+        font-size:24px;
+    }
+    .menu_de_navigation a{
+        padding:7px 9px;
+        font-size:13px;
+    }
+}
+@media (max-width:900px){
+    .outils-header{
+        align-items:center;
+        flex-direction:row;
+        flex-wrap:wrap;
+    }
+    .zone-recherches-rapides{
+        grid-template-columns:1fr;
+    }
+}
+@media (max-width:800px){
+    .ligne-header{
+        grid-template-columns:1fr;
+        justify-items:center;
+        gap:14px;
+    }
+    .bloc-logo,
+    .choix-langue,
+    .centre-header,
+    .outils-header{
+        width:100%;
+        justify-content:center;
+    }
+    .bloc-logo{
+        justify-content:center;
+    }
+    .outils-header{
+        flex-direction:row;
+    }
+    .fiche-horizontale-station-carbuscope{
+        grid-template-columns:1fr;
+    }
+    .entete-station-carbuscope{
+        display:block;
+    }
+    .badge-etat-station-carbuscope{
+        margin-top:10px;
+    }
+    .colonne-horaires-station-carbuscope,
+    .colonne-prix-station-carbuscope{
+        border-right:none;
+        border-top:1px solid #e5e7eb;
+        padding-top:14px;
+        padding-right:0;
+    }
+    .colonne-services-station-carbuscope ul{
+        columns:1;
+    }
+}
+@media (max-width:700px){
+    main,
+    .page-principale,
+    .page-technique,
+    .page-accueil,
+    .page-statistiques{
+        width:94%;
+        padding:16px 0;
+    }
+    main section,
+    .cadre-doux,
+    .coin-carte-france,
+    .cadre-technique,
+    .ouverture-technique,
+    .section-introduction-accueil,
+    .section-carte-france,
+    .section-recherche-localisation,
+    .bloc-message-erreur,
+    .bloc-region-selectionnee,
+    .introduction-statistiques,
+    .bloc-villes-populaires{
+        padding:14px;
+        margin-bottom:14px;
+    }
+    .centre-header h1,
+    .titre-marque,
+    .entete-accueil h1{
+        font-size:24px;
+    }
+    .bloc-logo img{
+        width:72px;
+    }
+    .menu_de_navigation a{
+        font-size:13px;
+        padding:6px 10px;
+    }
+    .bouton-icone-header,
+    .choix-langue .bouton-icone-header,
+    .choix-style .bouton-icone-header{
+        width:42px;
+        height:36px;
+        padding:5px;
+    }
+    .choix-langue .bouton-icone-header img{
+        width:32px;
+        height:22px;
+    }
+    .choix-style .bouton-icone-header img{
+        width:28px;
+        height:28px;
+    }
+    table{
+        font-size:14px;
+    }
+    .carte-resume-statistique h2{
+        font-size:28px;
+    }
+    .ligne-ville-consultee{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+    .site-footer,
+    .bas-page{
+        padding:22px 18px;
+    }
+    .site-footer .footer-contenu,
+    .footer-contenu{
+        grid-template-columns:1fr;
+        text-align:center;
+        gap:12px;
+    }
+    .site-footer .footer-gauche,
+    .site-footer .footer-centre,
+    .site-footer .footer-droite,
+    .footer-gauche,
+    .footer-centre,
+    .footer-droite{
+        justify-self:center;
+        text-align:center;
+        white-space:normal;
+    }
+}
+.panneau-recherche-resultats {
+    background: #ffffff;
+    border: 1px solid #e1e8f0;
+    border-radius: 16px;
+    padding: 22px;
+    margin: 26px 0 20px;
+    box-shadow: 0 14px 34px rgba(15, 35, 65, 0.08);
+}
+.formulaire-recherche-stations {
+    display: grid;
+    grid-template-columns: minmax(220px, 1fr) minmax(200px, 0.8fr) minmax(420px, 1.4fr);
+    gap: 22px;
+    align-items: end;
+}
+.champ-recherche-stations label,
+.etiquette-affichage-resultats {
+    display: block;
+    margin-bottom: 8px;
+    color: #0b2a52;
+    font-weight: 800;
+    font-size: 15px;
+}
+.champ-ville-recherche-resultats,
+.choix-carburant-resultats,
+.champ-position-resultats {
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #ffffff;
+    border: 1px solid #dfe7f1;
+    border-radius: 10px;
+    padding: 0 14px;
+    box-shadow: inset 0 1px 2px rgba(15, 35, 65, 0.04);
+}
+.icone-recherche-resultats {
+    color: #23466f;
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1;
+}
+.champ-ville-recherche-resultats input,
+.choix-carburant-resultats select {
+    width: 100%;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #18365e;
+    font-size: 16px;
+    font-weight: 700;
+}
+.choix-carburant-resultats select {
+    cursor: pointer;
+}
+.champ-position-resultats {
+    color: #18365e;
+    font-size: 16px;
+    font-weight: 700;
+}
+.choix-affichage-resultats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border: 1px solid #dfe7f1;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #ffffff;
+}
+.choix-affichage-resultats button {
+    min-height: 50px;
+    border: 0;
+    border-right: 1px solid #dfe7f1;
+    background: #ffffff;
+    color: #193b65;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+.choix-affichage-resultats button:last-child {
+    border-right: 0;
+}
+.choix-affichage-resultats button:hover,
+.choix-affichage-resultats button.actif {
+    background: linear-gradient(135deg, #0d6efd, #0877ff);
+    color: #ffffff;
+    box-shadow: 0 10px 22px rgba(13, 110, 253, 0.24);
+}
+.resume-recherche-resultats {
+    background: #ffffff;
+    border: 1px solid #e1e8f0;
+    border-radius: 16px;
+    padding: 22px 26px 24px;
+    margin: 20px 0 28px;
+    box-shadow: 0 14px 34px rgba(15, 35, 65, 0.08);
+}
+.resume-recherche-resultats h2 {
+    margin: 0 0 18px;
+    color: #0b2a52;
+    font-size: 24px;
+    font-weight: 900;
+}
+.grille-resume-resultats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+.carte-resume-resultats {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 8px 28px;
+    border-right: 1px solid #dfe7f1;
+}
+.carte-resume-resultats:first-child {
+    padding-left: 0;
+}
+.carte-resume-resultats:last-child {
+    border-right: 0;
+    padding-right: 0;
+}
+.pastille-resume-resultats {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 25px;
+    flex: 0 0 auto;
+}
+.pastille-ville-resultats,
+.pastille-stations-resultats {
+    background: #eaf4ff;
+    color: #0d6efd;
+}
+.pastille-carburant-resultats {
+    background: #eafbea;
+    color: #16a34a;
+}
+.pastille-affichage-resultats {
+    background: #f1e8ff;
+    color: #7c3aed;
+}
+.detail-resume-resultats span {
+    display: block;
+    color: #526987;
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+.detail-resume-resultats strong {
+    display: block;
+    color: #0b2a52;
+    font-size: 19px;
+    font-weight: 900;
+}
+@media (max-width: 1050px) {
+    .formulaire-recherche-stations {
+        grid-template-columns: 1fr 1fr;
+    }
+    .champ-affichage-resultats {
+        grid-column: 1 / -1;
+    }
+    .grille-resume-resultats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px 0;
+    }
+    .carte-resume-resultats:nth-child(2) {
+        border-right: 0;
+    }
+}
+@media (max-width: 700px) {
+    .formulaire-recherche-stations {
+        grid-template-columns: 1fr;
+    }
+    .choix-affichage-resultats {
+        grid-template-columns: 1fr 1fr;
+    }
+    .grille-resume-resultats {
+        grid-template-columns: 1fr;
+    }
+    .carte-resume-resultats,
+    .carte-resume-resultats:first-child,
+    .carte-resume-resultats:last-child {
+        border-right: 0;
+        border-bottom: 1px solid #dfe7f1;
+        padding: 12px 0;
+    }
+    .carte-resume-resultats:last-child {
+        border-bottom: 0;
+    }
+}
+.colonne-horaires-station-carbuscope {
+    position: relative;
+    background: linear-gradient(135deg, #f8fbff 0%, #ffffff 100%);
+    border: 1px solid #dbeafe;
+    border-radius: 16px;
+    padding: 18px 18px 18px 20px;
+    box-shadow: 0 10px 24px rgba(15, 35, 65, 0.07);
+}
+.colonne-horaires-station-carbuscope h4 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #0b2a52;
+    font-size: 18px;
+    font-weight: 900;
+    margin-bottom: 14px;
+}
+.colonne-horaires-station-carbuscope h4::before {
+    content: "◷";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #eaf4ff;
+    color: #0d6efd;
+    font-size: 18px;
+    font-weight: 900;
+}
+.colonne-horaires-station-carbuscope p {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 9px 0;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #ffffff;
+    border: 1px solid #e6eef8;
+    color: #18365e;
+    font-size: 15px;
+    line-height: 1.45;
+}
+.colonne-horaires-station-carbuscope p strong {
+    color: #526987;
+    font-weight: 850;
+    white-space: nowrap;
+}
+.colonne-horaires-station-carbuscope .etat-station-ouverte,
+.badge-etat-station-carbuscope.etat-station-ouverte {
+    background: #e8f9ef;
+    color: #15803d;
+    border-color: #bbf7d0;
+}
+.colonne-horaires-station-carbuscope .etat-station-fermee,
+.badge-etat-station-carbuscope.etat-station-fermee {
+    background: #fff0f0;
+    color: #b91c1c;
+    border-color: #fecaca;
+}
+.colonne-horaires-station-carbuscope .etat-station-inconnue,
+.badge-etat-station-carbuscope.etat-station-inconnue {
+    background: #fff8e5;
+    color: #b45309;
+    border-color: #fde68a;
+}
+@media (max-width: 700px) {
+    .colonne-horaires-station-carbuscope {
+        padding: 16px;
+    }
+    .colonne-horaires-station-carbuscope p {
+        display: block;
+    }
+    .colonne-horaires-station-carbuscope p strong {
+        display: block;
+        margin-bottom: 3px;
+    }
+}
+.badge-horaire-24h-carbuscope {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 42px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #16a34a;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 900;
+    box-shadow: 0 6px 14px rgba(22, 163, 74, 0.25);
+}
+.information-ouverture-station-carbuscope {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 850;
+}
+.horaire-station-24h {
+    border-color: #bbf7d0 !important;
+    background: #f0fdf4 !important;
+    color: #14532d !important;
+    font-weight: 800;
+}
+.horaire-station-detaille {
+    border-color: #dbeafe !important;
+}
+.horaire-station-inconnu,
+.distance-station-invalide-carbuscope {
+    border-color: #fde68a !important;
+    background: #fffbeb !important;
+    color: #92400e !important;
+}
+body.mode-nuit .colonne-horaires-station-carbuscope {
+    background: linear-gradient(135deg, #13233d 0%, #172842 100%);
+    border-color: #355276;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+body.mode-nuit .colonne-horaires-station-carbuscope h4 {
+    color: #dbeafe;
+}
+body.mode-nuit .colonne-horaires-station-carbuscope p {
+    background: #0f1d33;
+    border-color: #355276;
+    color: #e5e7eb;
+}
+body.mode-nuit .colonne-horaires-station-carbuscope p strong {
+    color: #bfdbfe;
+}
+.colonne-informations-station-carbuscope {
+    background: linear-gradient(135deg, #f8fbff 0%, #ffffff 100%);
+    border: 1px solid #dbeafe;
+    border-radius: 16px;
+    padding: 18px 18px 18px 20px;
+    box-shadow: 0 10px 24px rgba(15, 35, 65, 0.07);
+}
+.colonne-informations-station-carbuscope h4 {
+    color: #0b2a52;
+    font-size: 18px;
+    font-weight: 900;
+    margin-bottom: 14px;
+}
+.colonne-informations-station-carbuscope p {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 9px 0;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #ffffff;
+    border: 1px solid #e6eef8;
+    color: #18365e;
+    font-size: 15px;
+    line-height: 1.45;
+}
+.colonne-informations-station-carbuscope p strong {
+    color: #526987;
+    font-weight: 850;
+    white-space: nowrap;
+}
+body.mode-nuit .colonne-informations-station-carbuscope {
+    background: linear-gradient(135deg, #13233d 0%, #172842 100%);
+    border-color: #355276;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+body.mode-nuit .colonne-informations-station-carbuscope h4 {
+    color: #dbeafe;
+}
+body.mode-nuit .colonne-informations-station-carbuscope p {
+    background: #0f1d33;
+    border-color: #355276;
+    color: #e5e7eb;
+}
+body.mode-nuit .colonne-informations-station-carbuscope p strong {
+    color: #bfdbfe;
+}
+@media (max-width: 700px) {
+    .colonne-informations-station-carbuscope p {
+        display: block;
+    }
+    .colonne-informations-station-carbuscope p strong {
+        display: block;
+        margin-bottom: 3px;
+    }
+}

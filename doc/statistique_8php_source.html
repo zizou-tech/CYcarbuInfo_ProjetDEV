@@ -1,0 +1,209 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Projet Web Prix des carburants:  Fichier source de statistique.php</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Projet Web Prix des carburants<span id="projectnumber">&#160;Version 1.0</span>
+   </div>
+   <div id="projectbrief">Documentation technique du site web de recherche des prix des carburants</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('statistique_8php_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">statistique.php</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="statistique_8php.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span>&lt;?php</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span>require_once __DIR__ . <span class="stringliteral">&#39;/includes/functions.inc.php&#39;</span>;</div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><a class="code hl_function" href="functions_8inc_8php.html#acd9518ad0e81a19a8d8cd137e7eae5e5">enregistrer_visiteur</a>();</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno"><a class="line" href="statistique_8php.html#ac61adefb58583938c9b820405ddfa018">    4</a></span><a class="code hl_variable" href="statistique_8php.html#ac61adefb58583938c9b820405ddfa018">$stats</a> = <a class="code hl_function" href="functions_8inc_8php.html#abebe09fcf903477c0a3663bc08f23792">lire_statistiques_site</a>();</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno"><a class="line" href="statistique_8php.html#a1aa1823392679007f66b74cc695e8044">    5</a></span><a class="code hl_variable" href="statistique_8php.html#a1aa1823392679007f66b74cc695e8044">$nomsVillesGraphique</a> = array_keys(<a class="code hl_variable" href="statistique_8php.html#ac61adefb58583938c9b820405ddfa018">$stats</a>[<span class="stringliteral">&#39;villes_top&#39;</span>]);</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno"><a class="line" href="statistique_8php.html#ab1ab2e746ff281c97bf934881ef4bfd4">    6</a></span><a class="code hl_variable" href="statistique_8php.html#ab1ab2e746ff281c97bf934881ef4bfd4">$nombresRecherchesGraphique</a> = array_values(<a class="code hl_variable" href="statistique_8php.html#ac61adefb58583938c9b820405ddfa018">$stats</a>[<span class="stringliteral">&#39;villes_top&#39;</span>]);</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="statistique_8php.html#a10ef15cdabb46dd245efab442b13ebd3">    7</a></span><a class="code hl_variable" href="statistique_8php.html#a10ef15cdabb46dd245efab442b13ebd3">$labelsGraphiqueJson</a> = htmlspecialchars(</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>    json_encode(<a class="code hl_variable" href="statistique_8php.html#a1aa1823392679007f66b74cc695e8044">$nomsVillesGraphique</a>, JSON_UNESCAPED_UNICODE),</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>    <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>,</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>    <span class="stringliteral">&#39;UTF-8&#39;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>);</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="statistique_8php.html#a0a9d5ea14043fbe91db2deb85afd2d8e">   12</a></span><a class="code hl_variable" href="statistique_8php.html#a0a9d5ea14043fbe91db2deb85afd2d8e">$valeursGraphiqueJson</a> = htmlspecialchars(</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    json_encode(<a class="code hl_variable" href="statistique_8php.html#ab1ab2e746ff281c97bf934881ef4bfd4">$nombresRecherchesGraphique</a>),</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>,</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <span class="stringliteral">&#39;UTF-8&#39;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>);</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>require_once __DIR__ . <span class="stringliteral">&#39;/includes/header.inc.php&#39;</span>;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>?&gt;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>&lt;main <span class="keyword">class</span>=<span class="stringliteral">&quot;page-statistiques&quot;</span>&gt;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    &lt;section <span class="keyword">class</span>=<span class="stringliteral">&quot;introduction-statistiques&quot;</span> aria-labelledby=<span class="stringliteral">&quot;titre-statistiques&quot;</span>&gt;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>        &lt;h1 <span class="keywordtype">id</span>=<span class="stringliteral">&quot;titre-statistiques&quot;</span>&gt;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>            &lt;?= htmlspecialchars(<a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;stats_title&#39;</span>), <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, <span class="stringliteral">&#39;UTF-8&#39;</span>) ?&gt;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>        &lt;/h1&gt;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>        &lt;p&gt;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>            &lt;?= htmlspecialchars(<a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;stats_intro&#39;</span>), <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, <span class="stringliteral">&#39;UTF-8&#39;</span>) ?&gt;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        &lt;/p&gt;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    &lt;/section&gt;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    &lt;section <span class="keyword">class</span>=<span class="stringliteral">&quot;resume-chiffres-site&quot;</span> aria-labelledby=<span class="stringliteral">&quot;titre-resume-statistiques&quot;</span>&gt;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        &lt;h2 <span class="keywordtype">id</span>=<span class="stringliteral">&quot;titre-resume-statistiques&quot;</span> <span class="keyword">class</span>=<span class="stringliteral">&quot;titre-cache&quot;</span>&gt;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>            &lt;?= htmlspecialchars(<a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;stats_summary_title&#39;</span>), <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, <span class="stringliteral">&#39;UTF-8&#39;</span>) ?&gt;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>        &lt;/h2&gt;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        &lt;article <span class="keyword">class</span>=<span class="stringliteral">&quot;carte-resume-statistique&quot;</span>&gt;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>            &lt;h3&gt;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>                &lt;?= htmlspecialchars(<a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;visitors&#39;</span>), <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, <span class="stringliteral">&#39;UTF-8&#39;</span>) ?&gt;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>            &lt;/h3&gt;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>            &lt;p <span class="keyword">class</span>=<span class="stringliteral">&quot;nombre-statistique&quot;</span>&gt;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>                &lt;?= htmlspecialchars((<span class="keywordtype">string</span>) <a class="code hl_variable" href="statistique_8php.html#ac61adefb58583938c9b820405ddfa018">$stats</a>[<span class="stringliteral">&#39;total_visiteurs&#39;</span>], <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, <span class="stringliteral">&#39;UTF-8&#39;</span>) ?&gt;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>            &lt;/p&gt;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        &lt;/article&gt;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        &lt;article <span class="keyword">class</span>=<span class="stringliteral">&quot;carte-resume-statistique&quot;</span>&gt;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>            &lt;h3&gt;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>                &lt;?= htmlspecialchars(<a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;saved_searches&#39;</span>), <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, <span class="stringliteral">&#39;UTF-8&#39;</span>) ?&gt;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>            &lt;/h3&gt;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>            &lt;p <span class="keyword">class</span>=<span class="stringliteral">&quot;nombre-statistique&quot;</span>&gt;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>                &lt;?= htmlspecialchars((<span class="keywordtype">string</span>) <a class="code hl_variable" href="statistique_8php.html#ac61adefb58583938c9b820405ddfa018">$stats</a>[<span class="stringliteral">&#39;total_recherches&#39;</span>], <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, <span class="stringliteral">&#39;UTF-8&#39;</span>) ?&gt;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>            &lt;/p&gt;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        &lt;/article&gt;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    &lt;/section&gt;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    &lt;section <span class="keyword">class</span>=<span class="stringliteral">&quot;bloc-villes-populaires&quot;</span> aria-labelledby=<span class="stringliteral">&quot;titre-villes-populaires&quot;</span>&gt;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        &lt;h2 <span class="keywordtype">id</span>=<span class="stringliteral">&quot;titre-villes-populaires&quot;</span>&gt;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>            &lt;?= htmlspecialchars(<a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;top_cities&#39;</span>), <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, <span class="stringliteral">&#39;UTF-8&#39;</span>) ?&gt;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        &lt;/h2&gt;</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        &lt;p&gt;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>            &lt;?= htmlspecialchars(<a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;top_cities_intro&#39;</span>), <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, <span class="stringliteral">&#39;UTF-8&#39;</span>) ?&gt;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        &lt;/p&gt;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        &lt;?php <span class="keywordflow">if</span> (empty(<a class="code hl_variable" href="statistique_8php.html#ac61adefb58583938c9b820405ddfa018">$stats</a>[<span class="stringliteral">&#39;villes_top&#39;</span>])): ?&gt;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>            &lt;p <span class="keyword">class</span>=<span class="stringliteral">&quot;message-statistiques-vide&quot;</span>&gt;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>                &lt;?= htmlspecialchars(<a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;no_search_yet&#39;</span>), <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, <span class="stringliteral">&#39;UTF-8&#39;</span>) ?&gt;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>            &lt;/p&gt;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="statistique_8php.html#a870ee5ccc0b26e79784b5d42f0031cc3">   60</a></span>        &lt;?php <span class="keywordflow">else</span>: ?&gt;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>            &lt;figure <span class="keyword">class</span>=<span class="stringliteral">&quot;zone-graphique-statistiques&quot;</span>&gt;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>                &lt;canvas</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>                    <span class="keywordtype">id</span>=<span class="stringliteral">&quot;graphique-villes-consultees&quot;</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>                    width=<span class="stringliteral">&quot;960&quot;</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>                    height=<span class="stringliteral">&quot;460&quot;</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>                    data-labels=<span class="stringliteral">&quot;&lt;?= $labelsGraphiqueJson ?&gt;&quot;</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>                    data-values=<span class="stringliteral">&quot;&lt;?= $valeursGraphiqueJson ?&gt;&quot;</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>                &gt;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="statistique_8php.html#af8e6ab90b7b90e787e8a3610be6659a9">   69</a></span>                    &lt;?= htmlspecialchars(<a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;chart_not_supported&#39;</span>), <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, <span class="stringliteral">&#39;UTF-8&#39;</span>) ?&gt;</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>                &lt;/canvas&gt;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>                &lt;figcaption <span class="keyword">class</span>=<span class="stringliteral">&quot;titre-cache&quot;</span>&gt;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>                    &lt;?= htmlspecialchars(<a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;chart_top_cities_caption&#39;</span>), <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, <span class="stringliteral">&#39;UTF-8&#39;</span>) ?&gt;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>                &lt;/figcaption&gt;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>            &lt;/figure&gt;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>            &lt;ol <span class="keyword">class</span>=<span class="stringliteral">&quot;liste-villes-consultees&quot;</span>&gt;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>                &lt;?php <span class="keywordflow">foreach</span> (<a class="code hl_variable" href="statistique_8php.html#ac61adefb58583938c9b820405ddfa018">$stats</a>[<span class="stringliteral">&#39;villes_top&#39;</span>] as <a class="code hl_variable" href="resulta_8php.html#acc3746cfaca53a8d6942c6252b17d14f">$ville</a> =&gt; $nombre): ?&gt;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>                    &lt;li <span class="keyword">class</span>=<span class="stringliteral">&quot;ligne-ville-consultee&quot;</span>&gt;</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>                        &lt;strong&gt;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>                            &lt;?= htmlspecialchars((<span class="keywordtype">string</span>) <a class="code hl_variable" href="resulta_8php.html#acc3746cfaca53a8d6942c6252b17d14f">$ville</a>, <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, <span class="stringliteral">&#39;UTF-8&#39;</span>) ?&gt;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>                        &lt;/strong&gt;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>                        &lt;span&gt;</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>                            &lt;?= htmlspecialchars((<span class="keywordtype">string</span>) $nombre, <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, <span class="stringliteral">&#39;UTF-8&#39;</span>) ?&gt;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>                            &lt;?= htmlspecialchars(<a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;consultation_s&#39;</span>), <a class="code hl_variable" href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, <span class="stringliteral">&#39;UTF-8&#39;</span>) ?&gt;</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>                        &lt;/span&gt;</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>                    &lt;/li&gt;</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="statistique_8php.html#a3da08f8a2679fa2651e093c5c84d61cc">   86</a></span>                &lt;?php <a class="code hl_variable" href="index_8php.html#a672d9707ef91db026c210f98cc601123">endforeach</a>; ?&gt;</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>            &lt;/ol&gt;</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno"><a class="line" href="statistique_8php.html#a82cd33ca97ff99f2fcc5e9c81d65251b">   88</a></span>        &lt;?php <a class="code hl_variable" href="index_8php.html#acf2980f3dc63082136d63a1eb46338d8">endif</a>; ?&gt;</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    &lt;/section&gt;</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>&lt;/main&gt;</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>&lt;?php require_once __DIR__ . <span class="stringliteral">&#39;/includes/footer.inc.php&#39;</span>; ?&gt;</div>
+<div class="ttc" id="afunctions_8inc_8php_html_abebe09fcf903477c0a3663bc08f23792"><div class="ttname"><a href="functions_8inc_8php.html#abebe09fcf903477c0a3663bc08f23792">lire_statistiques_site</a></div><div class="ttdeci">lire_statistiques_site()</div><div class="ttdef"><b>Definition</b> <a href="functions_8inc_8php_source.html#l01321">functions.inc.php:1321</a></div></div>
+<div class="ttc" id="afunctions_8inc_8php_html_acd9518ad0e81a19a8d8cd137e7eae5e5"><div class="ttname"><a href="functions_8inc_8php.html#acd9518ad0e81a19a8d8cd137e7eae5e5">enregistrer_visiteur</a></div><div class="ttdeci">enregistrer_visiteur()</div><div class="ttdoc">Enregistre la visite d&#39;un utilisateur dans le fichier CSV d&#39;activité, en utilisant un cookie pour évi...</div><div class="ttdef"><b>Definition</b> <a href="functions_8inc_8php_source.html#l01017">functions.inc.php:1017</a></div></div>
+<div class="ttc" id="afunctions_8inc_8php_html_ad37f7674657ac72f922dde91883c8474"><div class="ttname"><a href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a></div><div class="ttdeci">traduire($cle)</div><div class="ttdef"><b>Definition</b> <a href="functions_8inc_8php_source.html#l00129">functions.inc.php:129</a></div></div>
+<div class="ttc" id="aindex_8php_html_a672d9707ef91db026c210f98cc601123"><div class="ttname"><a href="index_8php.html#a672d9707ef91db026c210f98cc601123">endforeach</a></div><div class="ttdeci">endforeach</div><div class="ttdef"><b>Definition</b> <a href="index_8php_source.html#l00164">index.php:162</a></div></div>
+<div class="ttc" id="aindex_8php_html_acf2980f3dc63082136d63a1eb46338d8"><div class="ttname"><a href="index_8php.html#acf2980f3dc63082136d63a1eb46338d8">endif</a></div><div class="ttdeci">if( $regions===[]) elseif($codeRegion !==&#39;&#39; &amp;&amp; $departements=== endif[]) elseif( $codeDepartement !==&#39;&#39; &amp;&amp;$villes===[]) if($derniereVilleConsultee !==&#39;&#39;)&lt;?=htmlspecialchars(traduire( &#39;last_city&#39;), ENT_QUOTES, &#39;UTF-8&#39;) ?&gt;&lt;?=htmlspecialchars( $derniereVilleConsultee, ENT_QUOTES, &#39;UTF-8&#39;) ?&gt;&lt;/p &gt;</div><div class="ttdef"><b>Definition</b> <a href="index_8php_source.html#l00078">index.php:73</a></div></div>
+<div class="ttc" id="aresulta_8php_html_a5431459d53093bee01d445cd556a04e5"><div class="ttname"><a href="resulta_8php.html#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a></div><div class="ttdeci">if($autourIp)&lt; span class=&quot;icone-recherche-resultats&quot;&gt; ⌖&lt;/span &gt;&lt; span &gt;&lt;?=htmlspecialchars(traduire( &#39;around_my_position&#39;), ENT_QUOTES, &#39;UTF-8&#39;) ?&gt;&lt;/span &gt;&lt;/article &gt; ENT_QUOTES</div><div class="ttdef"><b>Definition</b> <a href="resulta_8php_source.html#l00295">resulta.php:295</a></div></div>
+<div class="ttc" id="aresulta_8php_html_acc3746cfaca53a8d6942c6252b17d14f"><div class="ttname"><a href="resulta_8php.html#acc3746cfaca53a8d6942c6252b17d14f">$ville</a></div><div class="ttdeci">$ville</div><div class="ttdef"><b>Definition</b> <a href="resulta_8php_source.html#l00004">resulta.php:4</a></div></div>
+<div class="ttc" id="astatistique_8php_html_a0a9d5ea14043fbe91db2deb85afd2d8e"><div class="ttname"><a href="statistique_8php.html#a0a9d5ea14043fbe91db2deb85afd2d8e">$valeursGraphiqueJson</a></div><div class="ttdeci">$valeursGraphiqueJson</div><div class="ttdef"><b>Definition</b> <a href="#l00012">statistique.php:12</a></div></div>
+<div class="ttc" id="astatistique_8php_html_a10ef15cdabb46dd245efab442b13ebd3"><div class="ttname"><a href="statistique_8php.html#a10ef15cdabb46dd245efab442b13ebd3">$labelsGraphiqueJson</a></div><div class="ttdeci">$labelsGraphiqueJson</div><div class="ttdef"><b>Definition</b> <a href="#l00007">statistique.php:7</a></div></div>
+<div class="ttc" id="astatistique_8php_html_a1aa1823392679007f66b74cc695e8044"><div class="ttname"><a href="statistique_8php.html#a1aa1823392679007f66b74cc695e8044">$nomsVillesGraphique</a></div><div class="ttdeci">$nomsVillesGraphique</div><div class="ttdef"><b>Definition</b> <a href="#l00005">statistique.php:5</a></div></div>
+<div class="ttc" id="astatistique_8php_html_ab1ab2e746ff281c97bf934881ef4bfd4"><div class="ttname"><a href="statistique_8php.html#ab1ab2e746ff281c97bf934881ef4bfd4">$nombresRecherchesGraphique</a></div><div class="ttdeci">$nombresRecherchesGraphique</div><div class="ttdef"><b>Definition</b> <a href="#l00006">statistique.php:6</a></div></div>
+<div class="ttc" id="astatistique_8php_html_ac61adefb58583938c9b820405ddfa018"><div class="ttname"><a href="statistique_8php.html#ac61adefb58583938c9b820405ddfa018">$stats</a></div><div class="ttdeci">$stats</div><div class="ttdef"><b>Definition</b> <a href="#l00004">statistique.php:4</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="statistique_8php.html">statistique.php</a></li>
+    <li class="footer">Généré le <span class="timestamp"></span> pour Projet Web Prix des carburants par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>

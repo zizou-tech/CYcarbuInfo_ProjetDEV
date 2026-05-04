@@ -1,0 +1,789 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Projet Web Prix des carburants: Référence du fichier resulta.php</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Projet Web Prix des carburants<span id="projectnumber">&#160;Version 1.0</span>
+   </div>
+   <div id="projectbrief">Documentation technique du site web de recherche des prix des carburants</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('resulta_8php.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Référence du fichier resulta.php</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><a href="resulta_8php_source.html">Aller au code source de ce fichier.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:aa761ffc5ad8fc4970838041e19903316" id="r_aa761ffc5ad8fc4970838041e19903316"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa761ffc5ad8fc4970838041e19903316">$afficherBlocGeneral</a> = true</td></tr>
+<tr class="memitem:ac85fa9ffed9fce8f80a3962bf2a8db61" id="r_ac85fa9ffed9fce8f80a3962bf2a8db61"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac85fa9ffed9fce8f80a3962bf2a8db61">$afficherBlocPrix</a> = in_array($modeAffichage, ['prix', 'complet'], true)</td></tr>
+<tr class="memitem:a3c3c312a474a41410f13889c4cf4fb78" id="r_a3c3c312a474a41410f13889c4cf4fb78"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3c3c312a474a41410f13889c4cf4fb78">$afficherBlocServices</a> = in_array($modeAffichage, ['services', 'complet'], true)</td></tr>
+<tr class="memitem:a047ba44c93cae47ba9da223f6bce0e1d" id="r_a047ba44c93cae47ba9da223f6bce0e1d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a047ba44c93cae47ba9da223f6bce0e1d">$aucuneStationPourCarburant</a> = false</td></tr>
+<tr class="memitem:a5fda511b41649e84152d93baaf2e5997" id="r_a5fda511b41649e84152d93baaf2e5997"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a5fda511b41649e84152d93baaf2e5997">$autourIp</a> = trim($_GET['autour_ip'] ?? '') === '1'</td></tr>
+<tr class="memitem:a6090219af858e6202a7fb9df74e1a0c3" id="r_a6090219af858e6202a7fb9df74e1a0c3"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a6090219af858e6202a7fb9df74e1a0c3">$carburants</a> = <a class="el" href="functions_8inc_8php.html#aa137b371b028e86f93432c0deb94e5a0">carburants_disponibles_station</a>($station)</td></tr>
+<tr class="memitem:a1c57080bbb4b2f687866cdae12ea75c5" id="r_a1c57080bbb4b2f687866cdae12ea75c5"><td class="memItemLeft"><a class="el" href="#abb078bc081384f29bd0f66e8f2c78ef2">if</a>(!in_array($modeAffichage, $modesAffichageAutorises, true))&#160;</td><td class="memItemRight"><a class="el" href="#a1c57080bbb4b2f687866cdae12ea75c5">$carburantsAutorises</a> = ['tous' =&gt; <a class="el" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>('all_fuels'),'gazole' =&gt; 'Gazole','sp95' =&gt; 'SP95','sp98' =&gt; 'SP98','e10' =&gt; 'E10','e85' =&gt; 'E85','gplc' =&gt; 'GPLc']</td></tr>
+<tr class="memitem:acc14b6a56ea08d72074abb06410f5a9c" id="r_acc14b6a56ea08d72074abb06410f5a9c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#acc14b6a56ea08d72074abb06410f5a9c">$carburantSelectionne</a></td></tr>
+<tr class="memitem:a0a2216fef0ad6ee029a2bae0983c4f01" id="r_a0a2216fef0ad6ee029a2bae0983c4f01"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a0a2216fef0ad6ee029a2bae0983c4f01">$codeDepartement</a> = trim($_GET['departement'] ?? ($_COOKIE['dernier_departement_consulte'] ?? ''))</td></tr>
+<tr class="memitem:aff025cc6805e918be11656fa80934bbf" id="r_aff025cc6805e918be11656fa80934bbf"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aff025cc6805e918be11656fa80934bbf">$codeDepartementRecherche</a> = $codeDepartement</td></tr>
+<tr class="memitem:aec181c166b17cb009ac7275be89f1f5f" id="r_aec181c166b17cb009ac7275be89f1f5f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aec181c166b17cb009ac7275be89f1f5f">$distanceKm</a> = <a class="el" href="functions_8inc_8php.html#a14d2a614df6c6131f0146349988a5abd">verifier_distance_station</a>($station['distance_km'] ?? null)</td></tr>
+<tr class="memitem:aa54ef3f02dc358404688a4af22556163" id="r_aa54ef3f02dc358404688a4af22556163"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa54ef3f02dc358404688a4af22556163">$etat</a> = <a class="el" href="functions_8inc_8php.html#a5534fc7cf3199160c81e7c7bf1f5a31b">determiner_etat_station</a>($station)</td></tr>
+<tr class="memitem:a2a4389a67ff579a41a9c766f05830537" id="r_a2a4389a67ff579a41a9c766f05830537"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2a4389a67ff579a41a9c766f05830537">$expirationCookiesUtilisateur</a> = time() + 31536000</td></tr>
+<tr class="memitem:a7f9d2f99ab63bd51394b9dda3cfd2b3c" id="r_a7f9d2f99ab63bd51394b9dda3cfd2b3c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a7f9d2f99ab63bd51394b9dda3cfd2b3c">$horaires</a> = <a class="el" href="functions_8inc_8php.html#a19ea9d15ed732aae9ba5b5700378fca2">preparer_affichage_horaires_station</a>($station)</td></tr>
+<tr class="memitem:a67d549ae7a990cbfc3ec0e1a965b3fa8" id="r_a67d549ae7a990cbfc3ec0e1a965b3fa8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a67d549ae7a990cbfc3ec0e1a965b3fa8">$infosLieu</a> = ['nom_departement' =&gt; '','nom_region' =&gt; '']</td></tr>
+<tr class="memitem:af4641793d02c867165519887c5c7ca68" id="r_af4641793d02c867165519887c5c7ca68"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#af4641793d02c867165519887c5c7ca68">$meilleurPrix</a> = <a class="el" href="functions_8inc_8php.html#acdea37c60509c4ed408fb3163b3b3422">meilleur_prix_station</a>($station)</td></tr>
+<tr class="memitem:abf17cb2dba2ed17cb28aa5f37deb5293" id="r_abf17cb2dba2ed17cb28aa5f37deb5293"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#abf17cb2dba2ed17cb28aa5f37deb5293">$message</a> = ''</td></tr>
+<tr class="memitem:aa8bd0c07cfe855510a30701211985d1a" id="r_aa8bd0c07cfe855510a30701211985d1a"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa8bd0c07cfe855510a30701211985d1a">$messageMemoire</a> = ''</td></tr>
+<tr class="memitem:a1b11f5542ac7b574b287214344ed336e" id="r_a1b11f5542ac7b574b287214344ed336e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a1b11f5542ac7b574b287214344ed336e">$modeAffichage</a> = trim( $_GET['affichage']?? $_COOKIE['mode_affichage_resultats'] ?? 'general')</td></tr>
+<tr class="memitem:aeb96bfb53fc58c4959016e1ff16cee6a" id="r_aeb96bfb53fc58c4959016e1ff16cee6a"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aeb96bfb53fc58c4959016e1ff16cee6a">$modesAffichageAutorises</a> = ['general', 'prix', 'services', 'complet']</td></tr>
+<tr class="memitem:a9bd3f9b54583fd8c11fcf3716958a567" id="r_a9bd3f9b54583fd8c11fcf3716958a567"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a9bd3f9b54583fd8c11fcf3716958a567">$nomRecherche</a> = ''</td></tr>
+<tr class="memitem:ae8118dfa6a3f4efee615e01cdf091cb0" id="r_ae8118dfa6a3f4efee615e01cdf091cb0"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ae8118dfa6a3f4efee615e01cdf091cb0">$nomsModesAffichage</a></td></tr>
+<tr class="memitem:a24ae4f84f646f37a05b65b6c0f87fd1a" id="r_a24ae4f84f646f37a05b65b6c0f87fd1a"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a24ae4f84f646f37a05b65b6c0f87fd1a">$prixLignes</a> = <a class="el" href="functions_8inc_8php.html#a8c5d5befaa0f230e71d71b12d14a4ad5">lignes_prix_station</a>($station, $carburantSelectionne)</td></tr>
+<tr class="memitem:a228747c76af9cab95062d7e7ed85c769" id="r_a228747c76af9cab95062d7e7ed85c769"><td class="memItemLeft">foreach($stations as $station)&#160;</td><td class="memItemRight"><a class="el" href="#a228747c76af9cab95062d7e7ed85c769">$resumeRecherche</a> = <a class="el" href="functions_8inc_8php.html#adc016351d628023690e6129c6b594c72">calculer_resume_recherche</a>($stations)</td></tr>
+<tr class="memitem:a7341f6c8cac990a347da1808291d606c" id="r_a7341f6c8cac990a347da1808291d606c"><td class="memItemLeft"><a class="el" href="#abb078bc081384f29bd0f66e8f2c78ef2">if</a>($ville==='' &amp;&amp;! $autourIp&#160;</td><td class="memItemRight"><a class="el" href="#a7341f6c8cac990a347da1808291d606c">$stations</a> ) = []</td></tr>
+<tr class="memitem:ae1976bd7640d3eaa15cce07b899632bf" id="r_ae1976bd7640d3eaa15cce07b899632bf"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ae1976bd7640d3eaa15cce07b899632bf">$stationsAutourVille</a> = []</td></tr>
+<tr class="memitem:a1c9da4d051c0f724a1e0982d1806aee5" id="r_a1c9da4d051c0f724a1e0982d1806aee5"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a1c9da4d051c0f724a1e0982d1806aee5">$stationsAvantPersonnalisation</a> = []</td></tr>
+<tr class="memitem:abff058add6b7724866cbb7757d7d9c85" id="r_abff058add6b7724866cbb7757d7d9c85"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#abff058add6b7724866cbb7757d7d9c85">$stationsDansVille</a> = []</td></tr>
+<tr class="memitem:a462c5e71e6cce5250e452e9de26bc310" id="r_a462c5e71e6cce5250e452e9de26bc310"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a462c5e71e6cce5250e452e9de26bc310">$typeRecherche</a> = 'ville'</td></tr>
+<tr class="memitem:acc3746cfaca53a8d6942c6252b17d14f" id="r_acc3746cfaca53a8d6942c6252b17d14f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#acc3746cfaca53a8d6942c6252b17d14f">$ville</a> = trim($_GET['ville'] ?? '')</td></tr>
+<tr class="memitem:ac7d9bdd4fcb17ae2493ba60a54deab47" id="r_ac7d9bdd4fcb17ae2493ba60a54deab47"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac7d9bdd4fcb17ae2493ba60a54deab47">$zoneApprox</a> = ''</td></tr>
+<tr class="memitem:a105268ff2c17cd944371ee34c938ceb5" id="r_a105268ff2c17cd944371ee34c938ceb5"><td class="memItemLeft"><a class="el" href="#abb078bc081384f29bd0f66e8f2c78ef2">if</a>( $ville !=='') elseif($autourIp)&#160;</td><td class="memItemRight"><a class="el" href="#a105268ff2c17cd944371ee34c938ceb5">else</a></td></tr>
+<tr class="memitem:a2ba9953bce8bda03ddae5b30443304af" id="r_a2ba9953bce8bda03ddae5b30443304af"><td class="memItemLeft">foreach($carburantsAutorises as $codeCarburant=&gt; $nomCarburant)&lt;?=$carburantSelectionne===$codeCarburant ? 'selected=&quot;selected&quot;' :'' ?&gt;&lt;?=htmlspecialchars( $nomCarburant, <a class="el" href="#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, 'UTF-8') ?&gt;&lt;/option &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2ba9953bce8bda03ddae5b30443304af">endforeach</a> = htmlspecialchars(<a class="el" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>('fuel'), <a class="el" href="#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, 'UTF-8')</td></tr>
+<tr class="memitem:a571a72ad4a154ff520e6256aaeda32c4" id="r_a571a72ad4a154ff520e6256aaeda32c4"><td class="memItemLeft"><a class="el" href="#abb078bc081384f29bd0f66e8f2c78ef2">if</a>($message !=='')&lt; h2 &gt;&lt;?=htmlspecialchars(<a class="el" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>( 'message'), <a class="el" href="#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, 'UTF-8') ?&gt;&lt;/h2 &gt;&lt; p &gt;&lt;?=htmlspecialchars( $message, <a class="el" href="#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, 'UTF-8') ?&gt;&lt;/p &gt;&lt;/section &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a571a72ad4a154ff520e6256aaeda32c4">endif</a> = htmlspecialchars(<a class="el" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>('results_cards_intro'), <a class="el" href="#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, 'UTF-8')</td></tr>
+<tr class="memitem:a5431459d53093bee01d445cd556a04e5" id="r_a5431459d53093bee01d445cd556a04e5"><td class="memItemLeft"><a class="el" href="#abb078bc081384f29bd0f66e8f2c78ef2">if</a>($autourIp)&lt; span class=&quot;icone-recherche-resultats&quot;&gt; ⌖&lt;/span &gt;&lt; span &gt;&lt;?=htmlspecialchars(<a class="el" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>( 'around_my_position'), ENT_QUOTES, 'UTF-8') ?&gt;&lt;/span &gt;&lt;/article &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a></td></tr>
+<tr class="memitem:abb078bc081384f29bd0f66e8f2c78ef2" id="r_abb078bc081384f29bd0f66e8f2c78ef2"><td class="memItemLeft">if($nomRecherche !=='') if( $codeDepartementRecherche !=='') if($infosLieu['nom_departement'] !=='') if( $infosLieu[ 'nom_region'] !=='')&#160;</td><td class="memItemRight"><a class="el" href="#abb078bc081384f29bd0f66e8f2c78ef2">if</a> ( $zoneApprox !=='')</td></tr>
+<tr class="memitem:ad4096954a327ad7dba1c8ee428e14356" id="r_ad4096954a327ad7dba1c8ee428e14356"><td class="memItemLeft"><a class="el" href="#abb078bc081384f29bd0f66e8f2c78ef2">if</a>( $nomRecherche !==''||$ville !==''||$autourIp||$stationsAvantPersonnalisation !==[]||$stations !==[])&lt; form method=&quot;get&quot; action=&quot;resulta.php&quot; class=&quot;formulaire-recherche-stations&quot;&gt; <a class="el" href="#abb078bc081384f29bd0f66e8f2c78ef2">if</a>(isset($_GET['lang']))&#160;</td><td class="memItemRight"><a class="el" href="#ad4096954a327ad7dba1c8ee428e14356">name</a></td></tr>
+</table>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentation des variables</h2>
+<a id="aa761ffc5ad8fc4970838041e19903316" name="aa761ffc5ad8fc4970838041e19903316"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa761ffc5ad8fc4970838041e19903316">&#9670;&#160;</a></span>$afficherBlocGeneral</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$afficherBlocGeneral = true</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00025">25</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="ac85fa9ffed9fce8f80a3962bf2a8db61" name="ac85fa9ffed9fce8f80a3962bf2a8db61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac85fa9ffed9fce8f80a3962bf2a8db61">&#9670;&#160;</a></span>$afficherBlocPrix</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$afficherBlocPrix = in_array($modeAffichage, ['prix', 'complet'], true)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00026">26</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a3c3c312a474a41410f13889c4cf4fb78" name="a3c3c312a474a41410f13889c4cf4fb78"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c3c312a474a41410f13889c4cf4fb78">&#9670;&#160;</a></span>$afficherBlocServices</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$afficherBlocServices = in_array($modeAffichage, ['services', 'complet'], true)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00027">27</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a047ba44c93cae47ba9da223f6bce0e1d" name="a047ba44c93cae47ba9da223f6bce0e1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a047ba44c93cae47ba9da223f6bce0e1d">&#9670;&#160;</a></span>$aucuneStationPourCarburant</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$aucuneStationPourCarburant = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00039">39</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a5fda511b41649e84152d93baaf2e5997" name="a5fda511b41649e84152d93baaf2e5997"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5fda511b41649e84152d93baaf2e5997">&#9670;&#160;</a></span>$autourIp</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$autourIp = trim($_GET['autour_ip'] ?? '') === '1'</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00006">6</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a6090219af858e6202a7fb9df74e1a0c3" name="a6090219af858e6202a7fb9df74e1a0c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6090219af858e6202a7fb9df74e1a0c3">&#9670;&#160;</a></span>$carburants</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$carburants = <a class="el" href="functions_8inc_8php.html#aa137b371b028e86f93432c0deb94e5a0">carburants_disponibles_station</a>($station)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00415">415</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="functions_8inc_8php_source.html#l00938">carburants_disponibles_station()</a>.</p>
+
+</div>
+</div>
+<a id="a1c57080bbb4b2f687866cdae12ea75c5" name="a1c57080bbb4b2f687866cdae12ea75c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c57080bbb4b2f687866cdae12ea75c5">&#9670;&#160;</a></span>$carburantsAutorises</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#abb078bc081384f29bd0f66e8f2c78ef2">if</a> (!in_array( $modeAffichage, $modesAffichageAutorises, true)) $carburantsAutorises = ['tous' =&gt; <a class="el" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>('all_fuels'),'gazole' =&gt; 'Gazole','sp95' =&gt; 'SP95','sp98' =&gt; 'SP98','e10' =&gt; 'E10','e85' =&gt; 'E85','gplc' =&gt; 'GPLc']</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00013">13</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="acc14b6a56ea08d72074abb06410f5a9c" name="acc14b6a56ea08d72074abb06410f5a9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc14b6a56ea08d72074abb06410f5a9c">&#9670;&#160;</a></span>$carburantSelectionne</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$carburantSelectionne</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Valeur initiale :</b><div class="fragment"><div class="line">                      = strtolower(</div>
+<div class="line">    trim($_GET[<span class="stringliteral">&#39;carburant&#39;</span>] ?? $_COOKIE[<span class="stringliteral">&#39;carburant_prefere_resultats&#39;</span>] ?? <span class="stringliteral">&#39;tous&#39;</span>)</div>
+<div class="line">)</div>
+</div><!-- fragment -->
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00014">14</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="functions_8inc_8php_source.html#l01191">cle_prix_depuis_carburant()</a>, <a class="el" href="functions_8inc_8php_source.html#l01227">filtrer_stations_par_carburant_selectionne()</a>, <a class="el" href="functions_8inc_8php_source.html#l01368">lignes_prix_station()</a>, <a class="el" href="functions_8inc_8php_source.html#l01310">preparer_stations_selon_affichage()</a>, et <a class="el" href="functions_8inc_8php_source.html#l01292">trier_stations_par_carburant_selectionne()</a>.</p>
+
+</div>
+</div>
+<a id="a0a2216fef0ad6ee029a2bae0983c4f01" name="a0a2216fef0ad6ee029a2bae0983c4f01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a2216fef0ad6ee029a2bae0983c4f01">&#9670;&#160;</a></span>$codeDepartement</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$codeDepartement = trim($_GET['departement'] ?? ($_COOKIE['dernier_departement_consulte'] ?? ''))</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00005">5</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="functions_8inc_8php_source.html#l00343">filtrer_villes_par_departement()</a>, <a class="el" href="functions_8inc_8php_source.html#l00746">recuperer_stations_autour_ville()</a>, <a class="el" href="functions_8inc_8php_source.html#l00319">recuperer_villes_par_departement()</a>, <a class="el" href="functions_8inc_8php_source.html#l00486">trouver_ville_par_nom()</a>, et <a class="el" href="functions_8inc_8php_source.html#l00445">ville_dans_departement()</a>.</p>
+
+</div>
+</div>
+<a id="aff025cc6805e918be11656fa80934bbf" name="aff025cc6805e918be11656fa80934bbf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff025cc6805e918be11656fa80934bbf">&#9670;&#160;</a></span>$codeDepartementRecherche</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$codeDepartementRecherche = $codeDepartement</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00044">44</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="aec181c166b17cb009ac7275be89f1f5f" name="aec181c166b17cb009ac7275be89f1f5f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec181c166b17cb009ac7275be89f1f5f">&#9670;&#160;</a></span>$distanceKm</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$distanceKm = <a class="el" href="functions_8inc_8php.html#a14d2a614df6c6131f0146349988a5abd">verifier_distance_station</a>($station['distance_km'] ?? null)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00417">417</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="functions_8inc_8php_source.html#l00824">enrichir_et_trier_stations()</a>, et <a class="el" href="functions_8inc_8php_source.html#l01426">verifier_distance_station()</a>.</p>
+
+</div>
+</div>
+<a id="aa54ef3f02dc358404688a4af22556163" name="aa54ef3f02dc358404688a4af22556163"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa54ef3f02dc358404688a4af22556163">&#9670;&#160;</a></span>$etat</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$etat = <a class="el" href="functions_8inc_8php.html#a5534fc7cf3199160c81e7c7bf1f5a31b">determiner_etat_station</a>($station)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00419">419</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a2a4389a67ff579a41a9c766f05830537" name="a2a4389a67ff579a41a9c766f05830537"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a4389a67ff579a41a9c766f05830537">&#9670;&#160;</a></span>$expirationCookiesUtilisateur</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$expirationCookiesUtilisateur = time() + 31536000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00003">3</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a7f9d2f99ab63bd51394b9dda3cfd2b3c" name="a7f9d2f99ab63bd51394b9dda3cfd2b3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f9d2f99ab63bd51394b9dda3cfd2b3c">&#9670;&#160;</a></span>$horaires</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$horaires = <a class="el" href="functions_8inc_8php.html#a19ea9d15ed732aae9ba5b5700378fca2">preparer_affichage_horaires_station</a>($station)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00420">420</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a67d549ae7a990cbfc3ec0e1a965b3fa8" name="a67d549ae7a990cbfc3ec0e1a965b3fa8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67d549ae7a990cbfc3ec0e1a965b3fa8">&#9670;&#160;</a></span>$infosLieu</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$infosLieu = ['nom_departement' =&gt; '','nom_region' =&gt; '']</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00045">45</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="af4641793d02c867165519887c5c7ca68" name="af4641793d02c867165519887c5c7ca68"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4641793d02c867165519887c5c7ca68">&#9670;&#160;</a></span>$meilleurPrix</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$meilleurPrix = <a class="el" href="functions_8inc_8php.html#acdea37c60509c4ed408fb3163b3b3422">meilleur_prix_station</a>($station)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00418">418</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="abf17cb2dba2ed17cb28aa5f37deb5293" name="abf17cb2dba2ed17cb28aa5f37deb5293"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf17cb2dba2ed17cb28aa5f37deb5293">&#9670;&#160;</a></span>$message</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$message = ''</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00040">40</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="aa8bd0c07cfe855510a30701211985d1a" name="aa8bd0c07cfe855510a30701211985d1a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8bd0c07cfe855510a30701211985d1a">&#9670;&#160;</a></span>$messageMemoire</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$messageMemoire = ''</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00007">7</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a1b11f5542ac7b574b287214344ed336e" name="a1b11f5542ac7b574b287214344ed336e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b11f5542ac7b574b287214344ed336e">&#9670;&#160;</a></span>$modeAffichage</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$modeAffichage = trim( $_GET['affichage']?? $_COOKIE['mode_affichage_resultats'] ?? 'general')</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00009">9</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="functions_8inc_8php_source.html#l01310">preparer_stations_selon_affichage()</a>.</p>
+
+</div>
+</div>
+<a id="aeb96bfb53fc58c4959016e1ff16cee6a" name="aeb96bfb53fc58c4959016e1ff16cee6a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb96bfb53fc58c4959016e1ff16cee6a">&#9670;&#160;</a></span>$modesAffichageAutorises</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$modesAffichageAutorises = ['general', 'prix', 'services', 'complet']</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00008">8</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a9bd3f9b54583fd8c11fcf3716958a567" name="a9bd3f9b54583fd8c11fcf3716958a567"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9bd3f9b54583fd8c11fcf3716958a567">&#9670;&#160;</a></span>$nomRecherche</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$nomRecherche = ''</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00041">41</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="functions_8inc_8php_source.html#l00370">meilleure_ville()</a>, <a class="el" href="functions_8inc_8php_source.html#l00424">noms_villes_proches()</a>, et <a class="el" href="functions_8inc_8php_source.html#l00486">trouver_ville_par_nom()</a>.</p>
+
+</div>
+</div>
+<a id="ae8118dfa6a3f4efee615e01cdf091cb0" name="ae8118dfa6a3f4efee615e01cdf091cb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8118dfa6a3f4efee615e01cdf091cb0">&#9670;&#160;</a></span>$nomsModesAffichage</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$nomsModesAffichage</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Valeur initiale :</b><div class="fragment"><div class="line">                    = [</div>
+<div class="line">    <span class="stringliteral">&#39;general&#39;</span> =&gt; <a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;display_general&#39;</span>),</div>
+<div class="line">    <span class="stringliteral">&#39;prix&#39;</span> =&gt; <a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;display_prices&#39;</span>),</div>
+<div class="line">    <span class="stringliteral">&#39;services&#39;</span> =&gt; <a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;display_services&#39;</span>),</div>
+<div class="line">    <span class="stringliteral">&#39;complet&#39;</span> =&gt; <a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;display_complete&#39;</span>)</div>
+<div class="line">]</div>
+<div class="ttc" id="afunctions_8inc_8php_html_ad37f7674657ac72f922dde91883c8474"><div class="ttname"><a href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a></div><div class="ttdeci">traduire($cle)</div><div class="ttdef"><b>Definition</b> <a href="functions_8inc_8php_source.html#l00129">functions.inc.php:129</a></div></div>
+</div><!-- fragment -->
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00368">368</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a24ae4f84f646f37a05b65b6c0f87fd1a" name="a24ae4f84f646f37a05b65b6c0f87fd1a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24ae4f84f646f37a05b65b6c0f87fd1a">&#9670;&#160;</a></span>$prixLignes</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$prixLignes = <a class="el" href="functions_8inc_8php.html#a8c5d5befaa0f230e71d71b12d14a4ad5">lignes_prix_station</a>($station, $carburantSelectionne)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00416">416</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a228747c76af9cab95062d7e7ed85c769" name="a228747c76af9cab95062d7e7ed85c769"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a228747c76af9cab95062d7e7ed85c769">&#9670;&#160;</a></span>$resumeRecherche</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">foreach ( $stations as $station) $resumeRecherche = <a class="el" href="functions_8inc_8php.html#adc016351d628023690e6129c6b594c72">calculer_resume_recherche</a>($stations)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00213">213</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a7341f6c8cac990a347da1808291d606c" name="a7341f6c8cac990a347da1808291d606c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7341f6c8cac990a347da1808291d606c">&#9670;&#160;</a></span>$stations</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#abb078bc081384f29bd0f66e8f2c78ef2">if</a> ( $ville==='' &amp;&amp;! $autourIp $stations)  = []</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00035">35</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="functions_8inc_8php_source.html#l01150">calculer_resume_recherche()</a>, <a class="el" href="functions_8inc_8php_source.html#l00824">enrichir_et_trier_stations()</a>, <a class="el" href="functions_8inc_8php_source.html#l01227">filtrer_stations_par_carburant_selectionne()</a>, <a class="el" href="functions_8inc_8php_source.html#l01310">preparer_stations_selon_affichage()</a>, <a class="el" href="functions_8inc_8php_source.html#l01292">trier_stations_par_carburant_selectionne()</a>, et <a class="el" href="functions_8inc_8php_source.html#l01145">trier_stations_par_prix()</a>.</p>
+
+</div>
+</div>
+<a id="ae1976bd7640d3eaa15cce07b899632bf" name="ae1976bd7640d3eaa15cce07b899632bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1976bd7640d3eaa15cce07b899632bf">&#9670;&#160;</a></span>$stationsAutourVille</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$stationsAutourVille = []</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00038">38</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a1c9da4d051c0f724a1e0982d1806aee5" name="a1c9da4d051c0f724a1e0982d1806aee5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c9da4d051c0f724a1e0982d1806aee5">&#9670;&#160;</a></span>$stationsAvantPersonnalisation</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$stationsAvantPersonnalisation = []</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00036">36</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="abff058add6b7724866cbb7757d7d9c85" name="abff058add6b7724866cbb7757d7d9c85"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abff058add6b7724866cbb7757d7d9c85">&#9670;&#160;</a></span>$stationsDansVille</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$stationsDansVille = []</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00037">37</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a462c5e71e6cce5250e452e9de26bc310" name="a462c5e71e6cce5250e452e9de26bc310"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a462c5e71e6cce5250e452e9de26bc310">&#9670;&#160;</a></span>$typeRecherche</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$typeRecherche = 'ville'</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00043">43</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="acc3746cfaca53a8d6942c6252b17d14f" name="acc3746cfaca53a8d6942c6252b17d14f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc3746cfaca53a8d6942c6252b17d14f">&#9670;&#160;</a></span>$ville</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$ville = trim($_GET['ville'] ?? '')</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00004">4</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="functions_8inc_8php_source.html#l00352">coordonnees_ville()</a>, <a class="el" href="functions_8inc_8php_source.html#l01045">enregistrer_recherche()</a>, <a class="el" href="functions_8inc_8php_source.html#l00599">geolocaliser_ip()</a>, <a class="el" href="functions_8inc_8php_source.html#l01321">lire_statistiques_site()</a>, <a class="el" href="functions_8inc_8php_source.html#l00370">meilleure_ville()</a>, <a class="el" href="functions_8inc_8php_source.html#l00455">nom_normalise_ville()</a>, <a class="el" href="functions_8inc_8php_source.html#l00746">recuperer_stations_autour_ville()</a>, <a class="el" href="functions_8inc_8php_source.html#l00319">recuperer_villes_par_departement()</a>, <a class="el" href="functions_8inc_8php_source.html#l00486">trouver_ville_par_nom()</a>, <a class="el" href="functions_8inc_8php_source.html#l00555">trouver_ville_plus_proche()</a>, et <a class="el" href="functions_8inc_8php_source.html#l00445">ville_dans_departement()</a>.</p>
+
+</div>
+</div>
+<a id="ac7d9bdd4fcb17ae2493ba60a54deab47" name="ac7d9bdd4fcb17ae2493ba60a54deab47"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7d9bdd4fcb17ae2493ba60a54deab47">&#9670;&#160;</a></span>$zoneApprox</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">$zoneApprox = ''</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00042">42</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a105268ff2c17cd944371ee34c938ceb5" name="a105268ff2c17cd944371ee34c938ceb5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a105268ff2c17cd944371ee34c938ceb5">&#9670;&#160;</a></span>else</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#abb078bc081384f29bd0f66e8f2c78ef2">if</a> ( $autourIp)&lt;span class=&quot;icone-recherche-resultats&quot;&gt; ⌖&lt;/span&gt;&lt;span&gt;&lt;?= htmlspecialchars(<a class="el" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>('around_my_position'), <a class="el" href="#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, 'UTF-8') ?&gt;&lt;/span&gt;&lt;/article&gt; else</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Valeur initiale :</b><div class="fragment"><div class="line">{</div>
+<div class="line">    <a class="code hl_variable" href="#abf17cb2dba2ed17cb28aa5f37deb5293">$message</a> = <a class="code hl_function" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>(<span class="stringliteral">&#39;msg_no_search&#39;</span>)</div>
+<div class="ttc" id="aresulta_8php_html_abf17cb2dba2ed17cb28aa5f37deb5293"><div class="ttname"><a href="#abf17cb2dba2ed17cb28aa5f37deb5293">$message</a></div><div class="ttdeci">$message</div><div class="ttdef"><b>Definition</b> <a href="resulta_8php_source.html#l00040">resulta.php:40</a></div></div>
+</div><!-- fragment -->
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00203">203</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a2ba9953bce8bda03ddae5b30443304af" name="a2ba9953bce8bda03ddae5b30443304af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ba9953bce8bda03ddae5b30443304af">&#9670;&#160;</a></span>endforeach</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">foreach ( $carburantsAutorises as $codeCarburant=&gt; $nomCarburant)&lt;?= $carburantSelectionne === $codeCarburant ? 'selected=&quot;selected&quot;' : '' ?&gt;&lt;?= htmlspecialchars($nomCarburant, <a class="el" href="#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, 'UTF-8') ?&gt;&lt;/option&gt; endforeach = htmlspecialchars(<a class="el" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>('fuel'), <a class="el" href="#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, 'UTF-8')</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00312">312</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a571a72ad4a154ff520e6256aaeda32c4" name="a571a72ad4a154ff520e6256aaeda32c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a571a72ad4a154ff520e6256aaeda32c4">&#9670;&#160;</a></span>endif</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#abb078bc081384f29bd0f66e8f2c78ef2">if</a> ( $resumeRecherche[ 'station_moins_chere'] !==null)&lt;h2&gt;&lt;?= htmlspecialchars(<a class="el" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>('cheapest_station_short'), <a class="el" href="#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, 'UTF-8') ?&gt;&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;&lt;?= htmlspecialchars(<a class="el" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>('fuel'), <a class="el" href="#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, 'UTF-8') ?&gt; endif = htmlspecialchars(<a class="el" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>('results_cards_intro'), <a class="el" href="#a5431459d53093bee01d445cd556a04e5">ENT_QUOTES</a>, 'UTF-8')</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00262">262</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="a5431459d53093bee01d445cd556a04e5" name="a5431459d53093bee01d445cd556a04e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5431459d53093bee01d445cd556a04e5">&#9670;&#160;</a></span>ENT_QUOTES</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#abb078bc081384f29bd0f66e8f2c78ef2">if</a> ( $resumeRecherche[ 'station_moins_chere'] !==null)&lt;h2&gt;&lt;?= htmlspecialchars(<a class="el" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>('cheapest_station_short'), ENT_QUOTES, 'UTF-8') ?&gt;&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;&lt;?= htmlspecialchars(<a class="el" href="functions_8inc_8php.html#ad37f7674657ac72f922dde91883c8474">traduire</a>('fuel'), ENT_QUOTES, 'UTF-8') ?&gt; ENT_QUOTES</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00295">295</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="functions_8inc_8php_source.html#l01589">nettoyer_texte_horaires_station()</a>.</p>
+
+</div>
+</div>
+<a id="abb078bc081384f29bd0f66e8f2c78ef2" name="abb078bc081384f29bd0f66e8f2c78ef2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb078bc081384f29bd0f66e8f2c78ef2">&#9670;&#160;</a></span>if</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">if </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>$zoneApprox !</em></span><span class="paramdefsep"> = </span><span class="paramdefval">=&#160;''</span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Valeur initiale :</b><div class="fragment"><div class="line">{</div>
+<div class="line">    <a class="code hl_variable" href="#a0a2216fef0ad6ee029a2bae0983c4f01">$codeDepartement</a> = <span class="stringliteral">&#39;&#39;</span></div>
+<div class="ttc" id="aresulta_8php_html_a0a2216fef0ad6ee029a2bae0983c4f01"><div class="ttname"><a href="#a0a2216fef0ad6ee029a2bae0983c4f01">$codeDepartement</a></div><div class="ttdeci">$codeDepartement</div><div class="ttdef"><b>Definition</b> <a href="resulta_8php_source.html#l00005">resulta.php:5</a></div></div>
+</div><!-- fragment -->
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00228">228</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+<a id="ad4096954a327ad7dba1c8ee428e14356" name="ad4096954a327ad7dba1c8ee428e14356"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad4096954a327ad7dba1c8ee428e14356">&#9670;&#160;</a></span>name</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#abb078bc081384f29bd0f66e8f2c78ef2">if</a> ( $autourIp) name</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Valeur initiale :</b><div class="fragment"><div class="line">=<span class="stringliteral">&quot;lang&quot;</span> value=<span class="stringliteral">&quot;&lt;?= htmlspecialchars((string) $_GET[&#39;lang&#39;], ENT_QUOTES, &#39;UTF-8&#39;) ?&gt;&quot;</span> /&gt;</div>
+<div class="line">           &lt;?php <a class="code hl_variable" href="index_8php.html#acf2980f3dc63082136d63a1eb46338d8">endif</a></div>
+<div class="ttc" id="aindex_8php_html_acf2980f3dc63082136d63a1eb46338d8"><div class="ttname"><a href="index_8php.html#acf2980f3dc63082136d63a1eb46338d8">endif</a></div><div class="ttdeci">if( $regions===[]) elseif($codeRegion !==&#39;&#39; &amp;&amp; $departements=== endif[]) elseif( $codeDepartement !==&#39;&#39; &amp;&amp;$villes===[]) if($derniereVilleConsultee !==&#39;&#39;)&lt;?=htmlspecialchars(traduire( &#39;last_city&#39;), ENT_QUOTES, &#39;UTF-8&#39;) ?&gt;&lt;?=htmlspecialchars( $derniereVilleConsultee, ENT_QUOTES, &#39;UTF-8&#39;) ?&gt;&lt;/p &gt;</div><div class="ttdef"><b>Definition</b> <a href="index_8php_source.html#l00078">index.php:73</a></div></div>
+</div><!-- fragment -->
+<p class="definition">Définition à la ligne <a class="el" href="resulta_8php_source.html#l00267">267</a> du fichier <a class="el" href="resulta_8php_source.html">resulta.php</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="resulta_8php.html">resulta.php</a></li>
+    <li class="footer">Généré le <span class="timestamp"></span> pour Projet Web Prix des carburants par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>

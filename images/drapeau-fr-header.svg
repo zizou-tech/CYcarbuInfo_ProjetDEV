@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 40" width="64" height="40" role="img" aria-label="Français">
+  <title>Français</title>
+  <defs>
+    <clipPath id="flag-rounded-fr">
+      <rect x="0" y="0" width="64" height="40" rx="7" ry="7"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#flag-rounded-fr)">
+    <rect x="0" y="0" width="21.333" height="40" fill="#002654"/>
+    <rect x="21.333" y="0" width="21.334" height="40" fill="#fff"/>
+    <rect x="42.667" y="0" width="21.333" height="40" fill="#ED2939"/>
+  </g>
+</svg>

@@ -1,0 +1,210 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Projet Web Prix des carburants: CYCarbuInfo — Projet Web Prix des carburants</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Projet Web Prix des carburants<span id="projectnumber">&#160;Version 1.0</span>
+   </div>
+   <div id="projectbrief">Documentation technique du site web de recherche des prix des carburants</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('index.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">CYCarbuInfo — Projet Web Prix des carburants </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="md__r_e_a_d_m_e"></a></p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
+Présentation générale</h1>
+<p><b>CYCarbuInfo</b>, aussi appelé <b>CarbuScop</b>, est un projet web développé en <b>PHP</b> permettant de rechercher des <b>stations-service en France métropolitaine</b> et d’afficher les <b>prix des carburants disponibles</b>.</p>
+<p>Le site propose plusieurs modes de recherche afin de rendre l’accès à l’information simple, progressif et adapté à différents usages :</p>
+<ul>
+<li>recherche rapide par <b>nom de ville</b> ;</li>
+<li>recherche progressive par <b>région → département → ville</b> ;</li>
+<li>recherche autour de la <b>position approximative de l’utilisateur</b> à partir de son adresse IP ;</li>
+<li>affichage des <b>stations-service proches</b> ;</li>
+<li>affichage des <b>prix des carburants disponibles</b> ;</li>
+<li>consultation de <b>statistiques d’utilisation</b> enregistrées dans un fichier CSV ;</li>
+<li>page technique montrant l’utilisation d’API externes en <b>JSON</b> et en <b>XML</b> ;</li>
+<li>interface bilingue <b>français / anglais</b> ;</li>
+<li>mémorisation de la langue et du thème grâce aux <b>cookies</b>.</li>
+</ul>
+<p>Ce projet met en œuvre une architecture web simple, claire et pédagogique, fondée sur l’utilisation de PHP côté serveur, de fichiers CSV pour certaines données locales, et d’API externes pour enrichir les résultats affichés à l’utilisateur.</p>
+<hr  />
+<h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+Objectifs du projet</h1>
+<p>L’objectif principal du projet est de concevoir un site web dynamique respectant les principes fondamentaux du développement web côté serveur.</p>
+<p>Le projet permet notamment de mettre en pratique :</p>
+<ul>
+<li>la structuration d’un site web en plusieurs pages ;</li>
+<li>l’utilisation de fichiers PHP réutilisables avec <span class="tt">include</span> et <span class="tt">require_once</span> ;</li>
+<li>la séparation entre la structure, le style, les scripts et les données ;</li>
+<li>la manipulation de fichiers <b>CSV</b> ;</li>
+<li>la récupération et le traitement de données <b>JSON</b> ;</li>
+<li>la récupération et le traitement de données <b>XML</b> ;</li>
+<li>l’appel à des <b>API externes</b> ;</li>
+<li>la gestion des <b>cookies</b> ;</li>
+<li>la création d’une interface bilingue ;</li>
+<li>l’utilisation de JavaScript pour améliorer l’interactivité ;</li>
+<li>la production de statistiques à partir des consultations ;</li>
+<li>la création d’une documentation technique avec <b>Doxygen</b>.</li>
+</ul>
+<hr  />
+<h1 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+Architecture générale</h1>
+<p>Le projet repose sur une architecture web classique en trois parties :</p>
+<ol type="1">
+<li><b>Client web</b><ul>
+<li>Navigateur de l’utilisateur ;</li>
+<li>affichage HTML/CSS ;</li>
+<li>interactions JavaScript ;</li>
+<li>formulaire de recherche ;</li>
+<li>carte cliquable ;</li>
+<li>graphique statistique avec <span class="tt">&lt;canvas&gt;</span>.</li>
+</ul>
+</li>
+<li><b>Serveur PHP</b><ul>
+<li>traitement des requêtes ;</li>
+<li>lecture des paramètres <span class="tt">GET</span> ;</li>
+<li>gestion des cookies ;</li>
+<li>récupération des données CSV ;</li>
+<li>appel aux API externes ;</li>
+<li>génération dynamique des pages HTML.</li>
+</ul>
+</li>
+<li><b>Sources de données</b><ul>
+<li>fichiers CSV locaux ;</li>
+<li>API publique des prix des carburants ;</li>
+<li>API de géolocalisation IP ;</li>
+<li>API Studio Ghibli ;</li>
+<li>données JSON et XML.</li>
+</ul>
+</li>
+</ol>
+<p>Cette organisation permet de séparer clairement les responsabilités du projet et de faciliter la maintenance du code.</p>
+<hr  />
+<h1 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+Fonctionnalités principales</h1>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+1. Page d’accueil</h1>
+<p>La page d’accueil constitue le point d’entrée principal du site.</p>
+<p>Elle permet à l’utilisateur :</p>
+<ul>
+<li>d’effectuer une recherche rapide par ville ;</li>
+<li>d’utiliser une recherche autour de sa position approximative ;</li>
+<li>de sélectionner une zone géographique grâce à une carte cliquable de la France ;</li>
+<li>de choisir progressivement une région, un département, puis une ville ;</li>
+<li>d’accéder aux principales rubriques du site.</li>
+</ul>
+<p>Cette page a pour rôle de rendre la recherche intuitive, rapide et accessible.</p>
+<hr  />
+<h1 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+2. Recherche par ville</h1>
+<p>La recherche par ville permet à l’utilisateur de saisir directement le nom d’une commune.</p>
+<p>Le système effectue ensuite plusieurs traitements :</p>
+<ul>
+<li>nettoyage du texte saisi ;</li>
+<li>suppression ou normalisation des accents ;</li>
+<li>comparaison avec les villes disponibles dans le fichier CSV ;</li>
+<li>recherche d’une correspondance exacte ;</li>
+<li>recherche d’une correspondance partielle ;</li>
+<li>recherche approximative avec une logique de similarité.</li>
+</ul>
+<p>Cette fonctionnalité permet de rendre la recherche plus tolérante aux petites erreurs de saisie.</p>
+<hr  />
+<h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
+3. Recherche par région, département et ville</h1>
+<p>Le site propose également une recherche progressive fondée sur une hiérarchie géographique :</p>
+<p>```text Région → Département → Ville </p>
+</div></div><!-- PageDoc -->
+<a href="doxygen_crawl.html"></a>
+</div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Généré le <span class="timestamp"></span> pour Projet Web Prix des carburants par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>
